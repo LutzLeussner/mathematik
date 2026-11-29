@@ -58,10 +58,6 @@ background:var(--karte);border:1px solid var(--rand)}
 <body>
 <div class="wrap">
   <div class="kopf"><h1>Memory: Begriff sucht Bild</h1><span>Normalparabel f(x) = x² · zu zweit an einem Tablet</span></div>
-  <div class="tabs">
-    <button id="t1" class="akt">1 · Offen zuordnen<small>Tippt einen Begriff an und dann das passende Bild.</small></button>
-    <button id="t2">2 · Verdeckt spielen<small>Deckt abwechselnd zwei Karten auf.</small></button>
-  </div>
   <div class="zeile" id="zeile"><div class="text" id="text"></div><div id="rechts"></div></div>
   <div id="feld"></div>
 </div>
@@ -76,7 +72,6 @@ function mische(a){ for (let i = a.length - 1; i > 0; i--){ const j = Math.floor
 function start(m){
   modus = m; lage = mische(KARTEN.map((_, i) => i)); wahl = []; paare = new Set(); sperre = false; dran = 0; punkte = [0, 0];
   clearTimeout(timer);
-  $("t1").className = m === 1 ? "akt" : ""; $("t2").className = m === 2 ? "akt" : "";
   const feld = $("feld"); feld.innerHTML = "";
   lage.forEach((ki, pos) => {
     const k = KARTEN[ki], b = document.createElement("button");
@@ -89,7 +84,7 @@ function start(m){
     b.addEventListener("click", () => tippe(pos));
     feld.appendChild(b);
   });
-  melde("", m === 1 ? "Welche Bildkarte passt zu welchem Begriff? Tippt zwei Karten an." : "Spieler A beginnt. Deckt zwei Karten auf.");
+  melde("", m === 1 ? "Welches Bild passt zu welchem Begriff? Tippt einen Begriff an und dann das passende Bild." : "Spieler A beginnt. Deckt zwei Karten auf.");
   passend();
 }
 
@@ -105,8 +100,8 @@ function melde(art, html){
   }
   if (paare.size === 8){
     const b = document.createElement("button"); b.className = "knopf"; b.style.marginLeft = "10px";
-    b.textContent = modus === 1 ? "Jetzt verdeckt spielen" : "Noch einmal spielen";
-    b.addEventListener("click", () => start(2)); r.appendChild(b);
+    b.textContent = "Neu mischen";
+    b.addEventListener("click", () => start(1)); r.appendChild(b);
   }
 }
 
@@ -161,8 +156,6 @@ function passend(){
   feld.style.setProperty("--w", Math.floor(beste) + "px");
 }
 
-$("t1").addEventListener("click", () => start(1));
-$("t2").addEventListener("click", () => start(2));
 window.addEventListener("resize", passend);
 start(1);
 </script>
