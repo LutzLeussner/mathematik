@@ -211,7 +211,7 @@ function aufgabe(si, li, ai) {
   if (a.bild) h += graph.apply(null, a.bild);
   if (!fertig) {
     if (a.typ === "felder") {
-      h += '<div class="eingabe">' + a.felder.map((f, i) => '<span class="lab">' + M(f.lab) + '</span><input type="text" inputmode="decimal" autocomplete="off" aria-label="Feld ' + (i + 1) + '" value="' + esc((z.ef || [])[i] || "") + '">').join("") + (a.ende ? '<span class="lab">' + M(a.ende) + '</span>' : '') + '<button class="knopf" data-pruef="1">Prüfen</button></div>';
+      h += '<div class="eingabe">' + a.felder.map((f, i) => '<span class="lab">' + M(f.lab) + '</span><input type="text" inputmode="decimal" autocomplete="off" aria-label="Feld ' + (i + 1) + '" value="' + esc((z.ef || [])[i] || "") + '">').join("") + (a.ende ? '<span class="lab">' + M(a.ende) + '</span>' : '') + '<button class="knopf grau" data-pm="1" aria-label="Vorzeichen wechseln">±</button>' + '<button class="knopf" data-pruef="1">Prüfen</button></div>';
     } else if (a.typ === "mc") {
       h += '<div class="opt">' + a.opts.map((o, i) => '<button data-opt="' + i + '"' + ((z.f || []).includes(i) ? ' class="falsch" disabled' : '') + '>' + M(o) + '</button>').join("") + '</div>';
     } else {
@@ -221,7 +221,7 @@ function aufgabe(si, li, ai) {
       h += '<input type="text"' + (a.typ === "term" ? ' class="breit"' : ' inputmode="decimal"') + ' autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Ergebnis" value="' + esc(z.e || "") + '">';
       if (a.typ === "x2") h += '<span class="lab">' + M((a.labs || [0, "x₂ ="])[1]) + '</span><input type="text" inputmode="decimal" autocomplete="off" aria-label="zweite Lösung" value="' + esc(z.e2 || "") + '">';
       if (a.einheit) h += '<span>' + esc(a.einheit) + '</span>';
-      h += (a.typ === "x2" ? '' : '<button class="knopf grau" data-pm="1" aria-label="Vorzeichen wechseln">±</button>') + '<button class="knopf" data-pruef="1">Prüfen</button></div>';
+      h += '<button class="knopf grau" data-pm="1" aria-label="Vorzeichen wechseln">±</button>' + '<button class="knopf" data-pruef="1">Prüfen</button></div>';
       if (a.typ === "x2") h += '<div class="sonder"><span class="fuss" style="margin:0 10px 0 0">Bei nur einer Lösung bleibt das zweite Feld leer.</span><button data-so="leer">Es gibt keine Lösung</button></div>';
       if (a.typ === "x" || a.typ === "leer" || a.typ === "alle") h += '<div class="sonder"><button data-so="leer">Es gibt keine Lösung</button><button data-so="alle">Jede Zahl ist Lösung</button></div>';
     }
@@ -355,7 +355,7 @@ app.addEventListener("click", e => {
   else if (b.dataset.bsp) { const r = b.parentNode.querySelector("tr.zu"); if (r) r.classList.remove("zu"); if (!b.parentNode.querySelector("tr.zu")) b.remove(); }
   else if (b.dataset.tipp) { document.getElementById("tipp").hidden = false; b.remove(); }
   else if (b.dataset.rel) { b.parentNode.querySelectorAll("button").forEach(x => x.classList.toggle("akt", x === b)); }
-  else if (b.dataset.pm) { const i = el.querySelector("input"); i.value = /^\s*[-−]/.test(i.value) ? i.value.replace(/^\s*[-−]/, "") : "−" + i.value; i.focus(); }
+  else if (b.dataset.pm) { const i = el.contains(letztesFeld) ? letztesFeld : el.querySelector("input"); i.value = /^\s*[-−]/.test(i.value) ? i.value.replace(/^\s*[-−]/, "") : "−" + i.value; i.focus(); }
   else if (b.dataset.neu) neueFassung(el);
   else if (b.dataset.pruef) pruefe(el);
   else if (b.dataset.so) pruefe(el, b.dataset.so);
@@ -366,6 +366,9 @@ app.addEventListener("click", e => {
     speichern(); neu();
   }
 });
+let letztesFeld = null;
+app.addEventListener("focusin", e => { if (e.target.tagName === "INPUT") letztesFeld = e.target; });
+app.addEventListener("pointerdown", e => { if (e.target.closest("[data-pm]")) e.preventDefault(); });
 app.addEventListener("keydown", e => { if (e.key === "Enter" && e.target.tagName === "INPUT") pruefe(e.target.closest(".auf")); });
 
 function route() {
