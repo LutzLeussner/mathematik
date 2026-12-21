@@ -1,5 +1,23 @@
 [
  {
+  "slug": "stoch001",
+  "titel": "001 AB Mehrstufige Experimente mit Treffer und kein Treffer",
+  "kurs": "Mathematik Grundkurs 12 · Stochastik",
+  "seit": "2026-12-21"
+ },
+ {
+  "slug": "stoch002",
+  "titel": "002 AB Bernoulli-Kette",
+  "kurs": "Mathematik Grundkurs 12 · Stochastik",
+  "seit": "2026-12-21"
+ },
+ {
+  "slug": "stoch003",
+  "titel": "003 AB Übung Formel von Bernoulli",
+  "kurs": "Mathematik Grundkurs 12 · Stochastik",
+  "seit": "2026-12-21"
+ },
+ {
   "slug": "stoch004",
   "titel": "004 AB Sachfragen übersetzen",
   "kurs": "Mathematik Grundkurs 12 · Stochastik",
