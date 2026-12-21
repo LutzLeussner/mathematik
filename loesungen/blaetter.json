@@ -1,5 +1,23 @@
 [
  {
+  "slug": "9qua001",
+  "titel": "9QUA 001 AB Die Normalparabel",
+  "kurs": "Mathematik Klasse 9 · Quadratische Funktionen",
+  "seit": "2026-12-21"
+ },
+ {
+  "slug": "9qua002",
+  "titel": "9QUA 002 AB Stelle und Funktionswert",
+  "kurs": "Mathematik Klasse 9 · Quadratische Funktionen",
+  "seit": "2026-12-21"
+ },
+ {
+  "slug": "9qua003",
+  "titel": "9QUA 003 AB Der Faktor a",
+  "kurs": "Mathematik Klasse 9 · Quadratische Funktionen",
+  "seit": "2026-12-21"
+ },
+ {
   "slug": "sin003",
   "titel": "003 AB Streckungen der Sinusfunktion",
   "kurs": "Mathematik Klasse 10 · Sinusfunktionen",
