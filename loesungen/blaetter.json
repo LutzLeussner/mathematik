@@ -58,5 +58,65 @@
   "titel": "004 AB Sachfragen übersetzen",
   "kurs": "Mathematik Grundkurs 12 · Stochastik",
   "seit": "2026-12-21"
+ },
+ {
+  "slug": "ufgk018",
+  "titel": "ufgk 018 AB Nullstellen ganzrationaler Funktionen üben",
+  "kurs": "Mathematik Grundkurs 11 · Untersuchungen von Funktionen",
+  "seit": "2026-12-21"
+ },
+ {
+  "slug": "ufgk019",
+  "titel": "ufgk 019 AB Extrempunkte berechnen",
+  "kurs": "Mathematik Grundkurs 11 · Untersuchungen von Funktionen",
+  "seit": "2026-12-21"
+ },
+ {
+  "slug": "ufgk021ma1",
+  "titel": "ufgk 021 AB Vermischte Übung zur Klausur 1 (ma1)",
+  "kurs": "Mathematik Grundkurs 11 · Untersuchungen von Funktionen",
+  "seit": "2026-12-21"
+ },
+ {
+  "slug": "ufgk021ma2",
+  "titel": "ufgk 021 AB Vermischte Übung zur Klausur 1 (ma2)",
+  "kurs": "Mathematik Grundkurs 11 · Untersuchungen von Funktionen",
+  "seit": "2026-12-21"
+ },
+ {
+  "slug": "ufgk023",
+  "titel": "ufgk 023 AB Wendepunkte und Wendetangente",
+  "kurs": "Mathematik Grundkurs 11 · Untersuchungen von Funktionen",
+  "seit": "2026-12-21"
+ },
+ {
+  "slug": "ufgk024",
+  "titel": "ufgk 024 AB Normale und Steigungswinkel",
+  "kurs": "Mathematik Grundkurs 11 · Untersuchungen von Funktionen",
+  "seit": "2026-12-21"
+ },
+ {
+  "slug": "ufgk026",
+  "titel": "ufgk 026 AB Symmetrie und Verhalten im Unendlichen",
+  "kurs": "Mathematik Grundkurs 11 · Untersuchungen von Funktionen",
+  "seit": "2026-12-21"
+ },
+ {
+  "slug": "ufgk027",
+  "titel": "ufgk 027 AB Produktregel",
+  "kurs": "Mathematik Grundkurs 11 · Untersuchungen von Funktionen",
+  "seit": "2026-12-21"
+ },
+ {
+  "slug": "ufgk027ma1",
+  "titel": "ufgk 027 AB Produktregel (ma1)",
+  "kurs": "Mathematik Grundkurs 11 · Untersuchungen von Funktionen",
+  "seit": "2026-12-21"
+ },
+ {
+  "slug": "ufgk034",
+  "titel": "ufgk 034 AB Vermischte Übung zur LEK 3",
+  "kurs": "Mathematik Grundkurs 11 · Untersuchungen von Funktionen",
+  "seit": "2026-12-21"
  }
 ]
