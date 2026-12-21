@@ -1,5 +1,41 @@
 [
  {
+  "slug": "sin003",
+  "titel": "003 AB Streckungen der Sinusfunktion",
+  "kurs": "Mathematik Klasse 10 · Sinusfunktionen",
+  "seit": "2026-12-21"
+ },
+ {
+  "slug": "sin004",
+  "titel": "004 AB Verschiebungen der Sinusfunktion",
+  "kurs": "Mathematik Klasse 10 · Sinusfunktionen",
+  "seit": "2026-12-21"
+ },
+ {
+  "slug": "sin005",
+  "titel": "005 AB Übung Graph und Gleichung",
+  "kurs": "Mathematik Klasse 10 · Sinusfunktionen",
+  "seit": "2026-12-21"
+ },
+ {
+  "slug": "sin007",
+  "titel": "007 AB Übung zur LEK 2 Sinusfunktionen",
+  "kurs": "Mathematik Klasse 10 · Sinusfunktionen",
+  "seit": "2026-12-21"
+ },
+ {
+  "slug": "sin008",
+  "titel": "008 AB Hausaufgabe zur LEK 2",
+  "kurs": "Mathematik Klasse 10 · Sinusfunktionen",
+  "seit": "2026-12-21"
+ },
+ {
+  "slug": "sin009",
+  "titel": "009 AB Trigonometrische Gleichungen",
+  "kurs": "Mathematik Klasse 10 · Sinusfunktionen",
+  "seit": "2026-12-21"
+ },
+ {
   "slug": "stoch001",
   "titel": "001 AB Mehrstufige Experimente mit Treffer und kein Treffer",
   "kurs": "Mathematik Grundkurs 12 · Stochastik",
